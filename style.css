@@ -25,3 +25,5 @@ main{max-width:1160px;padding:0 20px}.catalog-intro{padding:20px 0 18px}.catalog
 .card .track-button .track-heart{color:#d62845;font-size:1.25em;line-height:1;vertical-align:-0.04em}
 
 #install{display:inline-block;background:#eee2fa;border:1px solid #b89acf;color:#57357b;font-weight:700}nav{flex-wrap:wrap}
+
+html{scroll-behavior:smooth}.back-to-top{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:20;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border:1px solid #b89acf;border-radius:999px;background:#7650a0;color:#fff;text-decoration:none;font-weight:700;box-shadow:0 4px 16px #53357b30}.back-to-top:hover{background:#603b8b}.back-to-top:focus-visible{outline:3px solid #ad7ed7;outline-offset:4px}body{padding-bottom:84px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
