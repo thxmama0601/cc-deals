@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "id": "demo-tea",
+      "title": "示範｜無糖茶飲 580ml × 24瓶",
+      "category": "食品飲料",
+      "price": 316,
+      "originalPrice": 696,
+      "verified": true,
+      "checkedAt": "2026-11-26T02:00:00Z",
+      "image": "",
+      "affiliateUrl": "",
+      "condition": "僅供功能展示，非真實報價。",
+      "history": [
+        {
+          "at": "2026-11-24T02:00:00Z",
+          "price": 356
+        },
+        {
+          "at": "2026-11-25T02:00:00Z",
+          "price": 336
+        }
+      ]
+    },
+    {
+      "id": "demo-noodle",
+      "title": "示範｜番茄風味拌麵 4包",
+      "category": "食品飲料",
+      "price": 50,
+      "originalPrice": 84,
+      "verified": true,
+      "checkedAt": "2026-11-26T02:00:00Z",
+      "image": "",
+      "affiliateUrl": "",
+      "condition": "僅供功能展示，非真實報價。",
+      "history": [
+        {
+          "at": "2026-11-24T02:00:00Z",
+          "price": 90
+        },
+        {
+          "at": "2026-11-25T02:00:00Z",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "id": "demo-clean",
+      "title": "示範｜濃縮洗衣精 1瓶",
+      "category": "清潔日用",
+      "price": 189,
+      "originalPrice": 399,
+      "verified": true,
+      "checkedAt": "2026-11-26T02:00:00Z",
+      "image": "",
+      "affiliateUrl": "",
+      "condition": "僅供功能展示，非真實報價。",
+      "history": [
+        {
+          "at": "2026-11-24T02:00:00Z",
+          "price": 229
+        },
+        {
+          "at": "2026-11-25T02:00:00Z",
+          "price": 209
+        }
+      ]
+    },
+    {
+      "id": "demo-towel",
+      "title": "示範｜柔棉毛巾 3入",
+      "category": "生活用品",
+      "price": 225,
+      "originalPrice": 450,
+      "verified": true,
+      "checkedAt": "2026-11-26T02:00:00Z",
+      "image": "",
+      "affiliateUrl": "",
+      "condition": "僅供功能展示，非真實報價。",
+      "history": [
+        {
+          "at": "2026-11-24T02:00:00Z",
+          "price": 265
+        },
+        {
+          "at": "2026-11-25T02:00:00Z",
+          "price": 245
+        }
+      ]
+    },
+    {
+      "id": "demo-cup",
+      "title": "示範｜日常保溫杯 500ml",
+      "category": "居家廚房",
+      "price": 399,
+      "originalPrice": 799,
+      "verified": true,
+      "checkedAt": "2026-11-26T02:00:00Z",
+      "image": "",
+      "affiliateUrl": "",
+      "condition": "僅供功能展示，非真實報價。",
+      "history": [
+        {
+          "at": "2026-11-24T02:00:00Z",
+          "price": 439
+        },
+        {
+          "at": "2026-11-25T02:00:00Z",
+          "price": 419
+        }
+      ]
+    },
+    {
+      "id": "demo-baby",
+      "title": "示範｜嬰兒柔濕巾 3包",
+      "category": "母嬰",
+      "price": 149,
+      "originalPrice": 299,
+      "verified": true,
+      "checkedAt": "2026-11-26T02:00:00Z",
+      "image": "",
+      "affiliateUrl": "",
+      "condition": "僅供功能展示，非真實報價。",
+      "history": [
+        {
+          "at": "2026-11-24T02:00:00Z",
+          "price": 189
+        },
+        {
+          "at": "2026-11-25T02:00:00Z",
+          "price": 169
+        }
+      ]
+    }
+  ]
+}
