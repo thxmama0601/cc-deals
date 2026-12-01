@@ -40,3 +40,6 @@ html{scroll-behavior:smooth}.back-to-top{position:fixed;right:20px;bottom:calc(2
 @media(max-width:360px){.catalog-panel .filters{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:minmax(0,1fr)}.top nav{flex-wrap:wrap}.card .discount.known-discount{font-size:24px}}
 
 .stock-badge{position:absolute;right:12px;top:12px;background:#575461;color:white;padding:8px 14px;border-radius:16px;font-size:20px;font-weight:700;z-index:2}.sold-out-button:disabled{background:#e8e5ec;color:#56515f;opacity:1;font-size:20px}
+
+/* Keep price and stock labels outside the product photo. */
+.card-badges{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:12px 12px 8px;min-width:0}.card .card-badges .discount,.card .card-badges .stock-badge{position:static;max-width:100%;margin:0;overflow-wrap:anywhere}.card-badges .discount{order:0}.card-badges .stock-badge{order:1;font-size:16px}.card .card-badges .discount.known-discount{font-size:22px;line-height:1.3}@media(max-width:760px){.card-badges{padding:10px 8px 8px}.card .card-badges .discount.known-discount{font-size:20px}}
