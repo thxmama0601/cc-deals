@@ -27,3 +27,9 @@ main{max-width:1160px;padding:0 20px}.catalog-intro{padding:20px 0 18px}.catalog
 #install{display:inline-block;background:#eee2fa;border:1px solid #b89acf;color:#57357b;font-weight:700}nav{flex-wrap:wrap}
 
 html{scroll-behavior:smooth}.back-to-top{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:20;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border:1px solid #b89acf;border-radius:999px;background:#7650a0;color:#fff;text-decoration:none;font-weight:700;box-shadow:0 4px 16px #53357b30}.back-to-top:hover{background:#603b8b}.back-to-top:focus-visible{outline:3px solid #ad7ed7;outline-offset:4px}body{padding-bottom:84px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Clear, consistent discounts across every category. */
+.card .discount.known-discount{font-size:24px;line-height:1.25;font-weight:800;color:#fff;background:#7544a3;border:0;padding:8px 12px;box-shadow:0 3px 10px #50306a22}
+.card .discount.unknown-discount{color:#697185;background:#f2f3f6;border-color:#dde1e8;font-size:12px}
+.deal-highlight{display:flex;align-items:center;gap:10px;margin:10px 0 8px;padding:10px 12px;border-radius:12px;background:#efe3fb;color:#60318c}.deal-highlight strong{font-size:27px;font-weight:800;line-height:1.2}.deal-highlight span{font-size:15px;font-weight:700}
+.card .price{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 9px}.card .price>span{font-size:14px;font-weight:700;color:#9a2940}.card .price strong{font-size:30px;font-weight:800;color:#dc263e}.card .price del{flex-basis:100%;font-size:15px;color:#687386}.card .saving{display:inline-block;margin-top:5px;color:#68408d;font-size:15px;font-weight:700}.card .offer-label{color:#68408d;font-size:13px;margin:5px 0}

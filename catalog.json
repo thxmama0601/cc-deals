@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T07:34:00.000Z",
+  "updatedAt": "2026-12-01T02:49:52.9663064Z",
   "products": [
     {
       "id": "goldbox:722673742921730",
@@ -149,7 +149,7 @@
     {
       "id": "goldbox:677360038625309",
       "productUrl": "",
-      "title": "KOLKO 舒裝系列 胖胖中大型行李箱 1031-4",
+      "title": "KOLKO 32吋 舒裝系列 胖胖中大型行李箱 A0172-19",
       "category": "服飾鞋包",
       "price": 1450,
       "originalPrice": null,
@@ -159,14 +159,14 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-11-29T11:43:08.025Z",
-      "image": "https://image4.coupangcdn.com/image/retail/images/2026/04/17/14/6/e1bec470-be98-49ca-8f7e-78bcd869adad.jpg",
-      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-38a5b44481437329&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D677360038625309%26itemId%3D677360038690844%26vendorItemId%3D677360038625289&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D677360038625309%26itemId%3D677360038690844%26vendorItemId%3D677360038625289%26traceid%3DV0-143-38a5b44481437329%26pt%3D0%26slot%3D7",
-      "condition": "酷澎官方商品資料；未提供原價，尚不能判定折數或是否降價。首購與其他資格優惠不包含在此價格。價格以酷澎結帳頁為準。",
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://image9.coupangcdn.com/image/retail/images/2026/04/17/9/1/e060334c-66b2-4cc1-9b31-696d74d290eb.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-38a5b44481437329&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D677360038625309%26itemId%3D677280472776769%26vendorItemId%3D677280472776750&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D677360038625309%26itemId%3D677280472776769%26vendorItemId%3D677280472776750%26traceid%3DV0-143-38a5b44481437329%26pt%3D0%26slot%3D2",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 1450,
-          "at": "2026-11-29T11:43:08.025Z"
+          "at": "2026-12-01T02:49:52.966Z"
         }
       ]
     },
@@ -219,35 +219,11 @@
       ]
     },
     {
-      "id": "goldbox:679905154973714",
-      "productUrl": "",
-      "title": "KOLKO 大容量前開中大型行李箱 8803-28",
-      "category": "服飾鞋包",
-      "price": 2039,
-      "originalPrice": null,
-      "source": "coupang-goldbox",
-      "priceStatus": null,
-      "priceLabel": "",
-      "displayFold": null,
-      "otherOffer": null,
-      "verified": true,
-      "checkedAt": "2026-11-29T11:43:08.025Z",
-      "image": "https://img2c.coupangcdn.com/image/retail/images/2026/04/24/15/7/18669d87-8ba6-427c-8580-aad80d808ba0.png",
-      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-d5581b9330e06bcd&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D679905154973714%26itemId%3D679902705500165%26vendorItemId%3D679902701289552&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D679905154973714%26itemId%3D679902705500165%26vendorItemId%3D679902701289552%26traceid%3DV0-143-d5581b9330e06bcd%26pt%3D0%26slot%3D10",
-      "condition": "酷澎官方商品資料；未提供原價，尚不能判定折數或是否降價。首購與其他資格優惠不包含在此價格。價格以酷澎結帳頁為準。",
-      "history": [
-        {
-          "price": 2039,
-          "at": "2026-11-29T11:43:08.025Z"
-        }
-      ]
-    },
-    {
       "id": "goldbox:592843412324352",
       "productUrl": "",
-      "title": "咪咪貓砂 純木薯貓砂/強力除臭黑科技植物貓砂, 1.2kg, 6包, 無香味",
+      "title": "咪咪貓砂 純木薯貓砂/強力除臭黑科技植物貓砂, 1.2kg, 2包, 無香味",
       "category": "寵物用品",
-      "price": 495,
+      "price": 139,
       "originalPrice": null,
       "source": "coupang-goldbox",
       "priceStatus": null,
@@ -255,14 +231,14 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-11-29T11:43:08.025Z",
-      "image": "https://image13.coupangcdn.com/image/retail/images/31814190565728-d0bbc20d-1b5a-43a2-9730-65d23c8e6679.jpg",
-      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-941591350c7c977e&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D592843412324352%26itemId%3D593270753181700%26vendorItemId%3D593270748905473&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D592843412324352%26itemId%3D593270753181700%26vendorItemId%3D593270748905473%26traceid%3DV0-143-941591350c7c977e%26pt%3D0%26slot%3D11",
-      "condition": "酷澎官方商品資料；未提供原價，尚不能判定折數或是否降價。首購與其他資格優惠不包含在此價格。價格以酷澎結帳頁為準。",
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://img1c.coupangcdn.com/image/retail/images/31737159954218-240367e0-81f4-429b-9d72-e067640f16fa.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-941591350c7c977e&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D592843412324352%26itemId%3D593270497247247%26vendorItemId%3D593270497263625&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D592843412324352%26itemId%3D593270497247247%26vendorItemId%3D593270497263625%26traceid%3DV0-143-941591350c7c977e%26pt%3D0%26slot%3D7",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
-          "price": 495,
-          "at": "2026-11-29T11:43:08.025Z"
+          "price": 139,
+          "at": "2026-12-01T02:49:52.966Z"
         }
       ]
     },
@@ -279,38 +255,14 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-11-29T11:43:08.025Z",
-      "image": "https://image14.coupangcdn.com/image/retail/images/3051857057672930-c9f89e1b-3ba3-45e7-86c7-106611a952d8.jpg",
-      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-8f7704001526962d&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D487055284994063%26itemId%3D487055251456006%26vendorItemId%3D487055251374083&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D487055284994063%26itemId%3D487055251456006%26vendorItemId%3D487055251374083%26traceid%3DV0-143-8f7704001526962d%26pt%3D0%26slot%3D12",
-      "condition": "酷澎官方商品資料；未提供原價，尚不能判定折數或是否降價。首購與其他資格優惠不包含在此價格。價格以酷澎結帳頁為準。",
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://img1c.coupangcdn.com/image/retail/images/195430322466221-641b1cdb-4e47-4350-a254-58f9535e1700.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-8f7704001526962d&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D487055284994063%26itemId%3D487055268233216%26vendorItemId%3D487055264022536&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D487055284994063%26itemId%3D487055268233216%26vendorItemId%3D487055264022536%26traceid%3DV0-143-8f7704001526962d%26pt%3D0%26slot%3D4",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 1850,
-          "at": "2026-11-29T11:43:08.025Z"
-        }
-      ]
-    },
-    {
-      "id": "goldbox:680970545922071",
-      "productUrl": "",
-      "title": "KOLKO 極簡主義前開登機箱 A0315-19",
-      "category": "其他商品",
-      "price": 1099,
-      "originalPrice": null,
-      "source": "coupang-goldbox",
-      "priceStatus": null,
-      "priceLabel": "",
-      "displayFold": null,
-      "otherOffer": null,
-      "verified": true,
-      "checkedAt": "2026-11-29T11:43:08.025Z",
-      "image": "https://img2a.coupangcdn.com/image/retail/images/2026/04/28/16/5/608c1391-6603-44fd-aa94-57adc20eab4b.png",
-      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-9b6228469c91036c&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D680970545922071%26itemId%3D681370464321556%26vendorItemId%3D681370464419851&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D680970545922071%26itemId%3D681370464321556%26vendorItemId%3D681370464419851%26traceid%3DV0-143-9b6228469c91036c%26pt%3D0%26slot%3D13",
-      "condition": "酷澎官方商品資料；未提供原價，尚不能判定折數或是否降價。首購與其他資格優惠不包含在此價格。價格以酷澎結帳頁為準。",
-      "history": [
-        {
-          "price": 1099,
-          "at": "2026-11-29T11:43:08.025Z"
+          "at": "2026-12-01T02:49:52.966Z"
         }
       ]
     },
@@ -2859,30 +2811,6 @@
       ]
     },
     {
-      "id": "goldbox:195029553348608",
-      "productUrl": "",
-      "title": "ZOOM 小蘇打洗衣精, 4.21L, 4桶, 1組",
-      "category": "清潔日用",
-      "price": 370,
-      "originalPrice": null,
-      "source": "coupang-partners",
-      "priceStatus": null,
-      "priceLabel": "",
-      "displayFold": null,
-      "otherOffer": null,
-      "verified": true,
-      "checkedAt": "2026-11-29T11:43:09.857Z",
-      "image": "https://img5a.coupangcdn.com/image/retail/images/579660149921389-85ac4226-f51b-4937-80cf-519b7a4380e5.jpg",
-      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-123-ef4758d22d637198&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D195029553348608%26itemId%3D195028341178380%26vendorItemId%3D195028341178376&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D195029553348608%26itemId%3D195028341178380%26vendorItemId%3D195028341178376%26traceid%3DV0-123-ef4758d22d637198%26pt%3D0%26slot%3D4",
-      "condition": "酷澎官方商品資料；未提供原價，尚不能判定折數或是否降價。首購與其他資格優惠不包含在此價格。價格以酷澎結帳頁為準。",
-      "history": [
-        {
-          "price": 370,
-          "at": "2026-11-29T11:43:09.857Z"
-        }
-      ]
-    },
-    {
       "id": "goldbox:21000332471584",
       "productUrl": "",
       "title": "gomgom 堅果蛋白質能量棒, 600g, 1盒",
@@ -2975,30 +2903,6 @@
         {
           "price": 330,
           "at": "2026-11-29T11:43:11.858Z"
-        }
-      ]
-    },
-    {
-      "id": "goldbox:207021710229505",
-      "productUrl": "",
-      "title": "ZOOM 小蘇打洗衣精, 2.1L, 4包",
-      "category": "清潔日用",
-      "price": 264,
-      "originalPrice": null,
-      "source": "coupang-partners",
-      "priceStatus": null,
-      "priceLabel": "",
-      "displayFold": null,
-      "otherOffer": null,
-      "verified": true,
-      "checkedAt": "2026-11-29T11:43:09.857Z",
-      "image": "https://image11.coupangcdn.com/image/retail/images/338958155519630-5b2036f9-ae9a-4ecb-9796-f3e91ab5afc4.jpg",
-      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-123-f494c16eeae62597&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D207021710229505%26itemId%3D207021710229506%26vendorItemId%3D207022339358720&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D207021710229505%26itemId%3D207021710229506%26vendorItemId%3D207022339358720%26traceid%3DV0-123-f494c16eeae62597%26pt%3D0%26slot%3D9",
-      "condition": "酷澎官方商品資料；未提供原價，尚不能判定折數或是否降價。首購與其他資格優惠不包含在此價格。價格以酷澎結帳頁為準。",
-      "history": [
-        {
-          "price": 264,
-          "at": "2026-11-29T11:43:09.857Z"
         }
       ]
     },
@@ -3214,30 +3118,6 @@
       "history": [
         {
           "price": 250,
-          "at": "2026-11-29T11:43:09.857Z"
-        }
-      ]
-    },
-    {
-      "id": "goldbox:154373481005067",
-      "productUrl": "",
-      "title": "ZOOM 小蘇打洗衣精, 4.21L, 1桶",
-      "category": "清潔日用",
-      "price": 216,
-      "originalPrice": null,
-      "source": "coupang-partners",
-      "priceStatus": null,
-      "priceLabel": "",
-      "displayFold": null,
-      "otherOffer": null,
-      "verified": true,
-      "checkedAt": "2026-11-29T11:43:09.857Z",
-      "image": "https://image5.coupangcdn.com/image/sd_image/de12/cde5b540e4d6df759815d28844fd5b69c3b855b4e7a4839da9890d09cab7.png",
-      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-123-3006c294bf7dfce0&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D154373481005067%26itemId%3D154373095145484%26vendorItemId%3D154373095145473&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D154373481005067%26itemId%3D154373095145484%26vendorItemId%3D154373095145473%26traceid%3DV0-123-3006c294bf7dfce0%26pt%3D0%26slot%3D20",
-      "condition": "酷澎官方商品資料；未提供原價，尚不能判定折數或是否降價。首購與其他資格優惠不包含在此價格。價格以酷澎結帳頁為準。",
-      "history": [
-        {
-          "price": 216,
           "at": "2026-11-29T11:43:09.857Z"
         }
       ]
@@ -6003,30 +5883,6 @@
       ]
     },
     {
-      "id": "goldbox:616424904966205",
-      "productUrl": "",
-      "title": "Samsung 三星 Galaxy S25 FE 智慧型手機 6.7吋 8G",
-      "category": "3C家電",
-      "price": 21490,
-      "originalPrice": null,
-      "source": "coupang-partners",
-      "priceStatus": null,
-      "priceLabel": "",
-      "displayFold": null,
-      "otherOffer": null,
-      "verified": true,
-      "checkedAt": "2026-11-29T11:43:17.556Z",
-      "image": "https://static.coupangcdn.com/image/retail/images/2025/10/29/9/3/f24e3ada-2570-42bf-8fa4-47593e9ac4e3.jpg",
-      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-913-8c3bb9fc9a9e066f-E5265&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D616424904966205%26itemId%3D616424904982590%26vendorItemId%3D616424904900648&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D616424904966205%26itemId%3D616424904982590%26vendorItemId%3D616424904900648%26traceid%3DV0-913-8c3bb9fc9a9e066f-E5265",
-      "condition": "酷澎官方商品資料；未提供原價，尚不能判定折數或是否降價。首購與其他資格優惠不包含在此價格。價格以酷澎結帳頁為準。",
-      "history": [
-        {
-          "price": 21490,
-          "at": "2026-11-29T11:43:17.556Z"
-        }
-      ]
-    },
-    {
       "id": "goldbox:728144902209582",
       "productUrl": "",
       "title": "DELL Plus QHD顯示器 原廠保固",
@@ -6123,30 +5979,6 @@
       ]
     },
     {
-      "id": "goldbox:466098021449735",
-      "productUrl": "",
-      "title": "Electrolux 伊萊克斯 WellQ6無線吸塵器 原廠保固",
-      "category": "3C家電",
-      "price": 5179,
-      "originalPrice": null,
-      "source": "coupang-partners",
-      "priceStatus": null,
-      "priceLabel": "",
-      "displayFold": null,
-      "otherOffer": null,
-      "verified": true,
-      "checkedAt": "2026-11-29T11:43:17.556Z",
-      "image": "https://static.coupangcdn.com/image/retail/images/150534438861891-79a0b814-e49d-44ec-a841-00a211918199.jpg",
-      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-913-dce381d1ed582c88-E5265&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D466098021449735%26itemId%3D466098021416966%26vendorItemId%3D466098021433348&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D466098021449735%26itemId%3D466098021416966%26vendorItemId%3D466098021433348%26traceid%3DV0-913-dce381d1ed582c88-E5265",
-      "condition": "酷澎官方商品資料；未提供原價，尚不能判定折數或是否降價。首購與其他資格優惠不包含在此價格。價格以酷澎結帳頁為準。",
-      "history": [
-        {
-          "price": 5179,
-          "at": "2026-11-29T11:43:17.556Z"
-        }
-      ]
-    },
-    {
       "id": "goldbox:450876296626179",
       "productUrl": "",
       "title": "HITACHI 日立 除濕機 7L RD-14FJ",
@@ -6166,30 +5998,6 @@
       "history": [
         {
           "price": 6431,
-          "at": "2026-11-29T11:43:17.556Z"
-        }
-      ]
-    },
-    {
-      "id": "goldbox:695117266419736",
-      "productUrl": "",
-      "title": "ASUS 華碩 FHD護眼電競螢幕 含立體聲喇叭",
-      "category": "3C家電",
-      "price": 2988,
-      "originalPrice": null,
-      "source": "coupang-partners",
-      "priceStatus": null,
-      "priceLabel": "",
-      "displayFold": null,
-      "otherOffer": null,
-      "verified": true,
-      "checkedAt": "2026-11-29T11:43:17.556Z",
-      "image": "https://static.coupangcdn.com/image/rs_quotation_api/emmucwko/29675d9f9f374985b5871d0aac974160.jpg",
-      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-913-b5e461dd3000be22-E5265&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D695117266419736%26itemId%3D695117266419737%26vendorItemId%3D695117266419722&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D695117266419736%26itemId%3D695117266419737%26vendorItemId%3D695117266419722%26traceid%3DV0-913-b5e461dd3000be22-E5265",
-      "condition": "酷澎官方商品資料；未提供原價，尚不能判定折數或是否降價。首購與其他資格優惠不包含在此價格。價格以酷澎結帳頁為準。",
-      "history": [
-        {
-          "price": 2988,
           "at": "2026-11-29T11:43:17.556Z"
         }
       ]
@@ -8599,6 +8407,1374 @@
         {
           "price": 130,
           "at": "2026-11-30T07:34:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "258076431073302|258077311860749|258075445379082",
+      "productUrl": "https://www.tw.coupang.com/products/258076431073302?itemId=258077311860749&vendorItemId=258075445379082",
+      "title": "台塑生醫 BioLead 防蹣抗菌濃縮洗衣精, 2kg, 1桶",
+      "category": "清潔日用",
+      "price": 175,
+      "originalPrice": 199,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/3412238567889767-ebf1b10b-7845-45f8-abba-f1e3423070fa.jpg",
+      "affiliateUrl": "https://coupa.ng/crwDjE",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 175,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "293192268218371|293190179438596|293192268218369",
+      "productUrl": "https://www.tw.coupang.com/products/293192268218371?itemId=293190179438596&vendorItemId=293192268218369",
+      "title": "南僑水晶 水晶肥皂洗衣用液體 鎖蓋式補充包 檸檬香茅, 1.4kg, 2包",
+      "category": "清潔日用",
+      "price": 240,
+      "originalPrice": 250,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/rs_quotation_web/sxbee4xn/57a590a16e2b421288d2a37c70317694.jpg",
+      "affiliateUrl": "https://coupa.ng/crwDjF",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 240,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "150840941690880|383137368457217|383137364279299",
+      "productUrl": "https://www.tw.coupang.com/products/150840941690880?itemId=383137368457217&vendorItemId=383137364279299",
+      "title": "TENA 添寧 PROskin 復健敢動褲, M, 11片, 6包",
+      "category": "清潔日用",
+      "price": 1275,
+      "originalPrice": 1295,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/612711550616744-94fb467a-4fb5-4e41-b123-88c64972eb83.jpg",
+      "affiliateUrl": "https://coupa.ng/crwDjG",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 1275,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "623771836514403|679543350116443|679543350100046",
+      "productUrl": "https://www.tw.coupang.com/products/623771836514403?itemId=679543350116443&vendorItemId=679543350100046",
+      "title": "多功能不鏽鋼防風曬衣/襪架, 高級灰, 1個",
+      "category": "清潔日用",
+      "price": 75,
+      "originalPrice": 389,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/2026/04/23/15/7/3ceb5e57-e330-49d8-8eeb-4e29a13c6c8f.jpg",
+      "affiliateUrl": "https://coupa.ng/crwDjH",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 75,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "260614970638343|271071043354626|271070099652608",
+      "productUrl": "https://www.tw.coupang.com/products/260614970638343?itemId=271071043354626&vendorItemId=271070099652608",
+      "title": "加倍潔 過碳酸鈉去污粉, 600g, 2包",
+      "category": "清潔日用",
+      "price": 114,
+      "originalPrice": 124,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/1022146555920237-34da55f5-b599-4fc1-a8c4-1ea3bb271ea5.png",
+      "affiliateUrl": "https://coupa.ng/crwDjI",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 114,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "257656677711873|257657554305025|255234404204549",
+      "productUrl": "https://www.tw.coupang.com/products/257656677711873?itemId=257657554305025&vendorItemId=255234404204549",
+      "title": "ORANGE HOUSE 橘子工坊 去油淨味 碗盤洗滌液 補充包, 500ml, 1包",
+      "category": "清潔日用",
+      "price": 77,
+      "originalPrice": 118,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/785454147367150-066cdf7c-2d6a-4dd9-a2eb-a763e071bf97.jpg",
+      "affiliateUrl": "https://coupa.ng/crwDjJ",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 77,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "618011538767936|458853606965252|458853606948868",
+      "productUrl": "https://www.tw.coupang.com/products/618011538767936?itemId=458853606965252&vendorItemId=458853606948868",
+      "title": "EVEREADY 永備 碳鋅電池 3號AA, 1組, 8顆",
+      "category": "3C家電",
+      "price": 49,
+      "originalPrice": 74,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/5792460578094-3e763a28-b3fd-4e46-b517-1bbd61191b32.jpg",
+      "affiliateUrl": "https://coupa.ng/crwDjK",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 49,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "260614077267975|260613078990855|260614970638337",
+      "productUrl": "https://www.tw.coupang.com/products/260614077267975?itemId=260613078990855&vendorItemId=260614970638337",
+      "title": "加倍潔 碗盤洗滌 液體小蘇打 去異味, 1kg, 1瓶",
+      "category": "清潔日用",
+      "price": 62,
+      "originalPrice": 72,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/sd_image/ce02/31741280055c3ca2f5949caed5675d0e90fe951be06af7cfe98fc9a18b98.png",
+      "affiliateUrl": "https://coupa.ng/crwDjL",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 62,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "279082860265479|151564752748544|151563993563136",
+      "productUrl": "https://www.tw.coupang.com/products/279082860265479?itemId=151564752748544&vendorItemId=151563993563136",
+      "title": "得意 金得意系列 巧撕廚房紙巾 112張, 6捲, 1袋",
+      "category": "清潔日用",
+      "price": 61,
+      "originalPrice": 95,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/4260808591434402-026ea9a7-b603-4203-9fbe-253ee168ace4.jpg",
+      "affiliateUrl": "https://coupa.ng/crwDjM",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 61,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "675900022358069|644300291293190|644300287098986",
+      "productUrl": "https://www.tw.coupang.com/products/675900022358069?itemId=644300291293190&vendorItemId=644300287098986",
+      "title": "farcent 花仙子 潔霜地板清潔劑 植萃低敏, 1桶, 2kg",
+      "category": "清潔日用",
+      "price": 99,
+      "originalPrice": 594,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/91890999721379-e3fbbd93-1625-487a-b4c1-b46edf49fac1.jpg",
+      "affiliateUrl": "https://coupa.ng/crwDjN",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 99,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "174396954099712|267819237195784|267821204340739",
+      "productUrl": "https://www.tw.coupang.com/products/174396954099712?itemId=267819237195784&vendorItemId=267821204340739",
+      "title": "Laurier 蕾妮亞 台灣公司貨 極吸好眠 晚安褲型夜用衛生棉, M~L, 2片, 4包",
+      "category": "清潔日用",
+      "price": 198,
+      "originalPrice": 208,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/84648807508318-5cc47550-d467-4963-bed5-7f0c03c61d37.jpg",
+      "affiliateUrl": "https://coupa.ng/crwDjO",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 198,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "463235710910465|497268243218437|497268243218434",
+      "productUrl": "https://www.tw.coupang.com/products/463235710910465?itemId=497268243218437&vendorItemId=497268243218434",
+      "title": "DUER 杜爾德澳 排水管泡泡清潔慕斯, 500ml, 2瓶",
+      "category": "清潔日用",
+      "price": 62,
+      "originalPrice": 68,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/69880465920964-6c2273ea-5480-4e4d-ad0b-87f850c2ecfc.jpg",
+      "affiliateUrl": "https://coupa.ng/crwDjP",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 62,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "341420179177480|435312320823298|435312320823296",
+      "productUrl": "https://www.tw.coupang.com/products/341420179177480?itemId=435312320823298&vendorItemId=435312320823296",
+      "title": "Mdmmd. 明洞國際 後宮涼感系列 新涼感抑菌護墊, 15cm, 20片, 4包",
+      "category": "清潔日用",
+      "price": 117,
+      "originalPrice": 148,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/264986199826417-0816c88f-e63c-48d8-86bf-735fed5536b1.jpg",
+      "affiliateUrl": "https://coupa.ng/crwDjQ",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 117,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "514301257236490|514301257220105|514301257220101",
+      "productUrl": "https://www.tw.coupang.com/products/514301257236490?itemId=514301257220105&vendorItemId=514301257220101",
+      "title": "捷華 戰術求生手環, 1入",
+      "category": "運動戶外",
+      "price": 7,
+      "originalPrice": 29,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/sd_image/8b89/c4520676df21d735b2f1be608f02867b5c8d651cf4f86b268469ca046a0f.png",
+      "affiliateUrl": "https://coupa.ng/crwDjR",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 7,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "257299838910475|257299838910476|257300711309315",
+      "productUrl": "https://www.tw.coupang.com/products/257299838910475?itemId=257299838910476&vendorItemId=257300711309315",
+      "title": "得意 捲筒式廚房紙巾 70張, 6捲, 1袋",
+      "category": "清潔日用",
+      "price": 69,
+      "originalPrice": 75,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/254751404482731-418e3385-c090-4b9d-b186-7678375a7675.png",
+      "affiliateUrl": "https://coupa.ng/crwDjT",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 69,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "666471944175706|462757803573251|462757803540481",
+      "productUrl": "https://www.tw.coupang.com/products/666471944175706?itemId=462757803573251&vendorItemId=462757803540481",
+      "title": "GOO.N 大王 輕薄舒爽 紙尿布 褲型 15~25kg, 2XL, 36片",
+      "category": "母嬰",
+      "price": 220,
+      "originalPrice": 315,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/382667215937801-81819682-ae3d-4695-b71e-d1c9e7d037e6.jpg",
+      "affiliateUrl": "https://coupa.ng/crwDjW",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 220,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "357302989193217|462757803573250|462757803556866",
+      "productUrl": "https://www.tw.coupang.com/products/357302989193217?itemId=462757803573250&vendorItemId=462757803556866",
+      "title": "GOO.N 大王 輕薄舒爽 紙尿布 褲型 12~17kg, XL, 42片",
+      "category": "母嬰",
+      "price": 220,
+      "originalPrice": 315,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/94884534979577-a9ae735b-fd21-4269-b53c-073f5761e249.jpg",
+      "affiliateUrl": "https://coupa.ng/crwDjX",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 220,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "644300287131759|644300287000688|644300287131737",
+      "productUrl": "https://www.tw.coupang.com/products/644300287131759?itemId=644300287000688&vendorItemId=644300287131737",
+      "title": "farcent 花仙子 潔霜地板清潔劑 除菌EX, 2kg, 1個",
+      "category": "清潔日用",
+      "price": 99,
+      "originalPrice": 594,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/2026/01/16/9/4/2e94f934-fbc4-4e01-a8fb-b447196fb24d.jpg",
+      "affiliateUrl": "https://coupa.ng/crwDjY",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 99,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "257300782612480|258099399049244|258099399049224",
+      "productUrl": "https://www.tw.coupang.com/products/257300782612480?itemId=258099399049244&vendorItemId=258099399049224",
+      "title": "得意 連續抽取式花紋衛生紙 100張, 12包, 2袋",
+      "category": "清潔日用",
+      "price": 224,
+      "originalPrice": 240,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/487322651438942-61d3afc0-dcdc-43ab-b17e-578db4cd7fff.jpg",
+      "affiliateUrl": "https://coupa.ng/crwDjZ",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 224,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "580269941637120|546940009807875|546940009824256",
+      "productUrl": "https://www.tw.coupang.com/products/580269941637120?itemId=546940009807875&vendorItemId=546940009824256",
+      "title": "淨新1600張真實容量 全宇宙cp值最高掛式衛生紙 五層面紙 掛式抽紙 抽取式 面紙 紙巾, 1入, 1包",
+      "category": "清潔日用",
+      "price": 27,
+      "originalPrice": 47,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/vendor_inventory/9b4d/7bf7e2c4a2264a5c0782b928324175b4c59c4053859da836bd2067cc7933.png",
+      "affiliateUrl": "https://coupa.ng/crwDj0",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 27,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "744444949037098|744444990980118|744444990898192",
+      "productUrl": "https://www.tw.coupang.com/products/744444949037098?itemId=744444990980118&vendorItemId=744444990898192",
+      "title": "Bold 日本原裝進口 新四合一4D洗衣膠囊 清新皂香, 6套, 13個裝",
+      "category": "清潔日用",
+      "price": 363,
+      "originalPrice": 438,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/2026/10/19/10/6/26c2a606-71c7-4338-a7fc-4dee777647fc.jpeg",
+      "affiliateUrl": "https://coupa.ng/crwDj5",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 363,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "260614970638342|265983583272964|215602086002688",
+      "productUrl": "https://www.tw.coupang.com/products/260614970638342?itemId=265983583272964&vendorItemId=215602086002688",
+      "title": "加倍潔 檸檬酸 + 小蘇打洗衣槽專用去汙劑, 300g, 3包",
+      "category": "清潔日用",
+      "price": 65,
+      "originalPrice": 75,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/248235156446961-4387cf3f-15a5-4d6e-b063-6f40e2399736.png",
+      "affiliateUrl": "https://coupa.ng/crwDj6",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 65,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "273311443419138|283839880478732|283839880478728",
+      "productUrl": "https://www.tw.coupang.com/products/273311443419138?itemId=283839880478732&vendorItemId=283839880478728",
+      "title": "LIVI 優活 SMART抽取式衛生紙 100抽 使用優質紙漿製成, 10包, 2袋",
+      "category": "清潔日用",
+      "price": 160,
+      "originalPrice": 200,
+      "source": "coupang-listing",
+      "priceStatus": null,
+      "priceLabel": "分類頁優惠價（資格以結帳頁為準）",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:55:00.000Z",
+      "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/230x230ex/image/retail/images/324198910745424-fb557f15-f2de-4958-b99a-5e2549778570.png",
+      "affiliateUrl": "https://coupa.ng/crwDj7",
+      "condition": "原價與售價取自酷澎分類頁同一張商品卡、同一包數規格。此為酷澎標示原價，並非歷史常態價。未額外扣除加入禮、會員優惠券、酷澎幣或銀行回饋；運費與優惠資格以結帳頁為準。",
+      "history": [
+        {
+          "price": 160,
+          "at": "2026-11-30T13:55:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:616424904966205",
+      "productUrl": "https://www.tw.coupang.com/products/616424904966205?itemId=616424904982590&vendorItemId=616424904900648",
+      "title": "Samsung 三星 Galaxy S25 FE 智慧型手機 6.7吋 8G, 冰藍, 256GB",
+      "category": "3C家電",
+      "price": 21490,
+      "originalPrice": 22990,
+      "source": "coupang-page",
+      "priceStatus": null,
+      "priceLabel": "限時優惠價",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:54:00.000Z",
+      "image": "https://static.coupangcdn.com/image/retail/images/2025/10/29/9/3/f24e3ada-2570-42bf-8fa4-47593e9ac4e3.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-913-8c3bb9fc9a9e066f-E5265&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D616424904966205%26itemId%3D616424904982590%26vendorItemId%3D616424904900648&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D616424904966205%26itemId%3D616424904982590%26vendorItemId%3D616424904900648%26traceid%3DV0-913-8c3bb9fc9a9e066f-E5265",
+      "condition": "已核對此規格商品頁的原價與優惠價。查價時顯示優惠剩下約 2 小時。折數按優惠價除以酷澎標示原價計算；未扣銀行回饋，價格以結帳頁為準。",
+      "history": [
+        {
+          "price": 21490,
+          "at": "2026-11-29T11:43:17.556Z"
+        },
+        {
+          "price": 21490,
+          "at": "2026-11-30T13:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:466098021449735",
+      "productUrl": "https://www.tw.coupang.com/products/466098021449735?itemId=466098021416966&vendorItemId=466098021433348",
+      "title": "Electrolux 伊萊克斯 WellQ6無線吸塵器 原廠保固, WQ61-1EDBF, 丹寧藍, 1個",
+      "category": "3C家電",
+      "price": 5179,
+      "originalPrice": 5990,
+      "source": "coupang-page",
+      "priceStatus": null,
+      "priceLabel": "限時優惠價",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:54:00.000Z",
+      "image": "https://static.coupangcdn.com/image/retail/images/150534438861891-79a0b814-e49d-44ec-a841-00a211918199.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-913-dce381d1ed582c88-E5265&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D466098021449735%26itemId%3D466098021416966%26vendorItemId%3D466098021433348&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D466098021449735%26itemId%3D466098021416966%26vendorItemId%3D466098021433348%26traceid%3DV0-913-dce381d1ed582c88-E5265",
+      "condition": "已核對此規格商品頁的原價與優惠價。查價時顯示優惠剩下約 2 小時。折數按優惠價除以酷澎標示原價計算；未扣銀行回饋，價格以結帳頁為準。",
+      "history": [
+        {
+          "price": 5179,
+          "at": "2026-11-29T11:43:17.556Z"
+        },
+        {
+          "price": 5179,
+          "at": "2026-11-30T13:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:695117266419736",
+      "productUrl": "https://www.tw.coupang.com/products/695117266419736?itemId=695117266419737&vendorItemId=695117266419722",
+      "title": "ASUS 華碩 FHD護眼電競螢幕 含立體聲喇叭, 27吋, VA279QG",
+      "category": "3C家電",
+      "price": 2988,
+      "originalPrice": null,
+      "source": "coupang-page",
+      "priceStatus": "no-discount",
+      "priceLabel": "商品頁售價",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:54:00.000Z",
+      "image": "https://static.coupangcdn.com/image/rs_quotation_api/emmucwko/29675d9f9f374985b5871d0aac974160.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-913-b5e461dd3000be22-E5265&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D695117266419736%26itemId%3D695117266419737%26vendorItemId%3D695117266419722&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D695117266419736%26itemId%3D695117266419737%26vendorItemId%3D695117266419722%26traceid%3DV0-913-b5e461dd3000be22-E5265",
+      "condition": "已核對此規格商品頁，目前未顯示劃線原價，不能計算折數。未扣酷澎幣、銀行回饋或其他規格的多件優惠；運費以結帳頁為準。",
+      "history": [
+        {
+          "price": 2988,
+          "at": "2026-11-29T11:43:17.556Z"
+        },
+        {
+          "price": 2988,
+          "at": "2026-11-30T13:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:195029553348608",
+      "productUrl": "https://www.tw.coupang.com/products/195029553348608?itemId=195028341178380&vendorItemId=195028341178376",
+      "title": "ZOOM 小蘇打洗衣精, 4.21L, 4桶, 1組",
+      "category": "清潔日用",
+      "price": 370,
+      "originalPrice": null,
+      "source": "coupang-page",
+      "priceStatus": "no-discount",
+      "priceLabel": "商品頁售價",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:54:00.000Z",
+      "image": "https://img5a.coupangcdn.com/image/retail/images/579660149921389-85ac4226-f51b-4937-80cf-519b7a4380e5.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-123-ef4758d22d637198&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D195029553348608%26itemId%3D195028341178380%26vendorItemId%3D195028341178376&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D195029553348608%26itemId%3D195028341178380%26vendorItemId%3D195028341178376%26traceid%3DV0-123-ef4758d22d637198%26pt%3D0%26slot%3D4",
+      "condition": "已核對此規格商品頁，目前未顯示劃線原價，不能計算折數。未扣酷澎幣、銀行回饋或其他規格的多件優惠；運費以結帳頁為準。",
+      "history": [
+        {
+          "price": 370,
+          "at": "2026-11-29T11:43:09.857Z"
+        },
+        {
+          "price": 370,
+          "at": "2026-11-30T13:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:207021710229505",
+      "productUrl": "https://www.tw.coupang.com/products/207021710229505?itemId=207021710229506&vendorItemId=207022339358720",
+      "title": "ZOOM 小蘇打洗衣精, 2.1L, 4包",
+      "category": "清潔日用",
+      "price": 264,
+      "originalPrice": null,
+      "source": "coupang-page",
+      "priceStatus": "no-discount",
+      "priceLabel": "商品頁售價",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:54:00.000Z",
+      "image": "https://image11.coupangcdn.com/image/retail/images/338958155519630-5b2036f9-ae9a-4ecb-9796-f3e91ab5afc4.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-123-f494c16eeae62597&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D207021710229505%26itemId%3D207021710229506%26vendorItemId%3D207022339358720&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D207021710229505%26itemId%3D207021710229506%26vendorItemId%3D207022339358720%26traceid%3DV0-123-f494c16eeae62597%26pt%3D0%26slot%3D9",
+      "condition": "已核對此規格商品頁，目前未顯示劃線原價，不能計算折數。未扣酷澎幣、銀行回饋或其他規格的多件優惠；運費以結帳頁為準。",
+      "history": [
+        {
+          "price": 264,
+          "at": "2026-11-29T11:43:09.857Z"
+        },
+        {
+          "price": 264,
+          "at": "2026-11-30T13:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:154373481005067",
+      "productUrl": "https://www.tw.coupang.com/products/154373481005067?itemId=154373095145484&vendorItemId=154373095145473",
+      "title": "ZOOM 小蘇打洗衣精, 4.21L, 1桶",
+      "category": "清潔日用",
+      "price": 216,
+      "originalPrice": null,
+      "source": "coupang-page",
+      "priceStatus": "no-discount",
+      "priceLabel": "商品頁售價",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-11-30T13:54:00.000Z",
+      "image": "https://image5.coupangcdn.com/image/sd_image/de12/cde5b540e4d6df759815d28844fd5b69c3b855b4e7a4839da9890d09cab7.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-123-3006c294bf7dfce0&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D154373481005067%26itemId%3D154373095145484%26vendorItemId%3D154373095145473&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D154373481005067%26itemId%3D154373095145484%26vendorItemId%3D154373095145473%26traceid%3DV0-123-3006c294bf7dfce0%26pt%3D0%26slot%3D20",
+      "condition": "已核對此規格商品頁，目前未顯示劃線原價，不能計算折數。未扣酷澎幣、銀行回饋或其他規格的多件優惠；運費以結帳頁為準。",
+      "history": [
+        {
+          "price": 216,
+          "at": "2026-11-29T11:43:09.857Z"
+        },
+        {
+          "price": 216,
+          "at": "2026-11-30T13:54:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:686417688543255",
+      "productUrl": "",
+      "title": "Bose 官方直營 消噪耳罩式耳機, 深紫紅色, QuietComfort Ultra",
+      "category": "3C家電",
+      "price": 8490,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://image1.coupangcdn.com/image/retail/images/487977828961074-e5cce161-78e6-4d07-9cb4-dba1c63592de.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-3edcef8fea2641db&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D686417688543255%26itemId%3D740033912668213%26vendorItemId%3D740033912684575&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D686417688543255%26itemId%3D740033912668213%26vendorItemId%3D740033912684575%26traceid%3DV0-143-3edcef8fea2641db%26pt%3D0%26slot%3D1",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 8490,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:679905154973714",
+      "productUrl": "",
+      "title": "KOLKO 大容量前開中大型行李箱 8803-28",
+      "category": "服飾鞋包",
+      "price": 2039,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://img4c.coupangcdn.com/image/retail/images/2026/04/24/15/7/18669d87-8ba6-427c-8580-aad80d808ba0.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-d5581b9330e06bcd&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D679905154973714%26itemId%3D679902705500165%26vendorItemId%3D679902701289552&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D679905154973714%26itemId%3D679902705500165%26vendorItemId%3D679902701289552%26traceid%3DV0-143-d5581b9330e06bcd%26pt%3D0%26slot%3D3",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 2039,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:680970545922071",
+      "productUrl": "",
+      "title": "KOLKO 極簡主義前開登機箱 A0315-19",
+      "category": "其他商品",
+      "price": 1099,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://image12.coupangcdn.com/image/retail/images/2026/04/28/16/5/608c1391-6603-44fd-aa94-57adc20eab4b.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-9b6228469c91036c&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D680970545922071%26itemId%3D681370464321556%26vendorItemId%3D681370464419851&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D680970545922071%26itemId%3D681370464321556%26vendorItemId%3D681370464419851%26traceid%3DV0-143-9b6228469c91036c%26pt%3D0%26slot%3D5",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 1099,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:639343181824212",
+      "productUrl": "",
+      "title": "MY SCHEMING 我的心機 複合3VC光感亮白精華噴霧 Triple Vita C Complex Brightening Spray, 100ml, 1個",
+      "category": "美妝保養",
+      "price": 99,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://img3a.coupangcdn.com/image/retail/images/2026/01/02/17/6/71ff77f8-352a-43a3-a709-cdd2c22192c2.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-e78678b7cab8a728&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D639343181824212%26itemId%3D639343181725907%26vendorItemId%3D639343181824159&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D639343181824212%26itemId%3D639343181725907%26vendorItemId%3D639343181824159%26traceid%3DV0-143-e78678b7cab8a728%26pt%3D0%26slot%3D6",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 99,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:520018559221761",
+      "productUrl": "",
+      "title": "香氛蠟燭 Y972, 茉莉, 88g, 3個",
+      "category": "其他商品",
+      "price": 58,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://image10.coupangcdn.com/image/retail/images/597837711108937-a8e84e83-20a2-441f-a92a-dc44c7c42822.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-49110c473e27b55c&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D520018559221761%26itemId%3D532387196747776%26vendorItemId%3D509236081491971&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D520018559221761%26itemId%3D532387196747776%26vendorItemId%3D509236081491971%26traceid%3DV0-143-49110c473e27b55c%26pt%3D0%26slot%3D8",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 58,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:466483029164048",
+      "productUrl": "",
+      "title": "Tefal 特福 爵士系列 不沾平底鍋, 30cm, 1個",
+      "category": "居家廚房",
+      "price": 564,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://image15.coupangcdn.com/image/retail/images/244521312575654-aa08e380-4bdf-419f-bc49-567e1862faf6.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-93b78f0f37429829&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D466483029164048%26itemId%3D268145835065354%26vendorItemId%3D268147806404611&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D466483029164048%26itemId%3D268145835065354%26vendorItemId%3D268147806404611%26traceid%3DV0-143-93b78f0f37429829%26pt%3D0%26slot%3D9",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 564,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:287727798960133",
+      "productUrl": "",
+      "title": "Tefal 特福 極致黑艷 不沾平底鍋 B2250695, 28cm, 1個",
+      "category": "居家廚房",
+      "price": 509,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://image8.coupangcdn.com/image/retail/images/329965649592730-9d46688d-2dea-429a-8fe7-e13cc16b71c7.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-f65dcfb18c515ac9&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D287727798960133%26itemId%3D287727798960134%26vendorItemId%3D287728767827970&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D287727798960133%26itemId%3D287727798960134%26vendorItemId%3D287728767827970%26traceid%3DV0-143-f65dcfb18c515ac9%26pt%3D0%26slot%3D10",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 509,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:739366963920932",
+      "productUrl": "",
+      "title": "TOMICA 聖誕驚喜月曆 2026 TW18912, 1套",
+      "category": "文具玩具",
+      "price": 1240,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://image11.coupangcdn.com/image/retail/images/2026/10/05/17/1/3bd50e9e-9294-4e8c-b7f6-858434e4d8e9.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-74d6f542f6a3ab10&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D739366963920932%26itemId%3D739366963904547%26vendorItemId%3D739366963888155&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D739366963920932%26itemId%3D739366963904547%26vendorItemId%3D739366963888155%26traceid%3DV0-143-74d6f542f6a3ab10%26pt%3D0%26slot%3D11",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 1240,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:475868237348872",
+      "productUrl": "",
+      "title": "不鏽鋼7層鞋架 收納架, 黑色, 1個",
+      "category": "居家廚房",
+      "price": 240,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://img2a.coupangcdn.com/image/sd_image/68e3/88ffe393a40b4ddeb76426591fb2f1853161cdab5ef07452b3f97888517d.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-677949b13d774b46&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D475868237348872%26itemId%3D475868237365260%26vendorItemId%3D475868237365253&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D475868237348872%26itemId%3D475868237365260%26vendorItemId%3D475868237365253%26traceid%3DV0-143-677949b13d774b46%26pt%3D0%26slot%3D12",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 240,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:501610077650959",
+      "productUrl": "",
+      "title": "吸護 成人醫用平面口罩, 50片, 1盒, 天藍色",
+      "category": "其他商品",
+      "price": 109,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://image9.coupangcdn.com/image/sd_image/41da/08ffff374dc2ed1c91ca8be6192918b999a293bebdda14dfeba3ad71beff.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-2816e00756c38592&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D501610077650959%26itemId%3D501610077650960%26vendorItemId%3D501610077650956&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D501610077650959%26itemId%3D501610077650960%26vendorItemId%3D501610077650956%26traceid%3DV0-143-2816e00756c38592%26pt%3D0%26slot%3D13",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 109,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:694395774730285",
+      "productUrl": "",
+      "title": "TAKARA TOMY 台灣高鐵創意軌道組, 混合顏色, 1套",
+      "category": "文具玩具",
+      "price": 1120,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://img2a.coupangcdn.com/image/retail/images/2026/06/03/13/5/ef4bbd1e-7324-4023-bb47-644e82422c1b.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-3b8299882ed78f37&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D694395774730285%26itemId%3D694395774812210%26vendorItemId%3D694395774730270&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D694395774730285%26itemId%3D694395774812210%26vendorItemId%3D694395774730270%26traceid%3DV0-143-3b8299882ed78f37%26pt%3D0%26slot%3D14",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 1120,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:452681499869187",
+      "productUrl": "",
+      "title": "HouseKeeper 妙管家 M666AS 全不鏽鋼雙焰磁吸爐 1.2kg, 銀色, 1個",
+      "category": "其他商品",
+      "price": 738,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://img2a.coupangcdn.com/image/sd_image/992d/921fce60d2725aebac421d5b799639e4d0a7d0f11846be0f401711a2ab78.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-f0d77f9d4b738382&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D452681499869187%26itemId%3D452681499885574%26vendorItemId%3D452681499901955&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D452681499869187%26itemId%3D452681499885574%26vendorItemId%3D452681499901955%26traceid%3DV0-143-f0d77f9d4b738382%26pt%3D0%26slot%3D15",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 738,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:721574642335787",
+      "productUrl": "",
+      "title": "THE u-hok 高絲蛋白護髮安瓶, 20個, 15ml",
+      "category": "美妝保養",
+      "price": 230,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://image2.coupangcdn.com/image/retail/images/2026/08/17/15/9/7a916890-0d67-47c2-aa49-26a792fe5718.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-501c35a2d1078807&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D721574642335787%26itemId%3D721574642335788%26vendorItemId%3D721574642368546&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D721574642335787%26itemId%3D721574642335788%26vendorItemId%3D721574642368546%26traceid%3DV0-143-501c35a2d1078807%26pt%3D0%26slot%3D16",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 230,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:164221396434950",
+      "productUrl": "",
+      "title": "Tefal 特福 極巧系列 不沾鍋具3件組 B266S393, 26 公分深平底鍋 + 28 公分小炒鍋 + 鍋鏟, 藍色, 1組",
+      "category": "居家廚房",
+      "price": 799,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://image3.coupangcdn.com/image/retail/images/1749807181091173-661df67b-d2dd-40a7-9755-1ec4ae56f39a.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-402c91a7604cd481&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D164221396434950%26itemId%3D164220939223058%26vendorItemId%3D283434714890240&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D164221396434950%26itemId%3D164220939223058%26vendorItemId%3D283434714890240%26traceid%3DV0-143-402c91a7604cd481%26pt%3D0%26slot%3D17",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 799,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:669363417677893",
+      "productUrl": "",
+      "title": "Amiss 勇字漁夫帽 男女適用",
+      "category": "其他商品",
+      "price": 99,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://image10.coupangcdn.com/image/retail/images/2026/03/26/13/3/99ff46c9-f011-48a5-aaee-da62cf04f9aa.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-3423f7935781881c&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D669363417677893%26itemId%3D669363417776200%26vendorItemId%3D669363417776177&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D669363417677893%26itemId%3D669363417776200%26vendorItemId%3D669363417776177%26traceid%3DV0-143-3423f7935781881c%26pt%3D0%26slot%3D18",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 99,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:430144430735363",
+      "productUrl": "",
+      "title": "PLAQUE REMOVER KURUN mini 潔淨滾輪牙刷 直立式 粉色, 1入, 1支",
+      "category": "清潔日用",
+      "price": 156,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://img5c.coupangcdn.com/image/sd_image/9788/ff7e9368977bf7d2c9453fd53dc6aef7baee5533c75da24a72f9b0a4888b.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-4b42e533e2e6e191&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D430144430735363%26itemId%3D430144430784517%26vendorItemId%3D430144430768129&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D430144430735363%26itemId%3D430144430784517%26vendorItemId%3D430144430768129%26traceid%3DV0-143-4b42e533e2e6e191%26pt%3D0%26slot%3D19",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 156,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:264894985224201",
+      "productUrl": "",
+      "title": "Elizabeth Arden 伊麗莎白雅頓 台灣公司貨 白茶野薑花淡香水, 100ml, 1瓶",
+      "category": "美妝保養",
+      "price": 1019,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://image11.coupangcdn.com/image/sd_image/8628/3af6441ce2d4ca87d08ddf46030757301266b48bf2e1b59bd05aeb348698.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-c491032642a9420c&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D264894985224201%26itemId%3D277672626192386%26vendorItemId%3D277671665713153&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D264894985224201%26itemId%3D277672626192386%26vendorItemId%3D277671665713153%26traceid%3DV0-143-c491032642a9420c%26pt%3D0%26slot%3D20",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 1019,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:491372771442692",
+      "productUrl": "",
+      "title": "MI MI LEO 台製 T刷毛保暖衣/保暖褲/竹炭機能升溫T恤/發熱衣 身高175~180cm適用",
+      "category": "服飾鞋包",
+      "price": 195,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://img3a.coupangcdn.com/image/sd_image/75e2/b7704b09242c0627e5abd18910a099cd5de2e13ae69ab0a4ce98a69cad59.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-17641ba410f89095&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D491372771442692%26itemId%3D491372771524611%26vendorItemId%3D491372771524608&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D491372771442692%26itemId%3D491372771524611%26vendorItemId%3D491372771524608%26traceid%3DV0-143-17641ba410f89095%26pt%3D0%26slot%3D21",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 195,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:572739114942470",
+      "productUrl": "",
+      "title": "HOMENHOUSE 抽取式分類垃圾袋 50抽, 10L, 4盒",
+      "category": "清潔日用",
+      "price": 208,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://img5a.coupangcdn.com/image/retail/images/358646883821138-99749341-8d52-44eb-8f29-7a5306fb4262.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-0f9d61fb9fa21b7b&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D572739114942470%26itemId%3D572739114991622%26vendorItemId%3D572739114991618&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D572739114942470%26itemId%3D572739114991622%26vendorItemId%3D572739114991618%26traceid%3DV0-143-0f9d61fb9fa21b7b%26pt%3D0%26slot%3D22",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 208,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:711377219764227",
+      "productUrl": "",
+      "title": "Skater 塑膠水壺 彈蓋直飲, 蓋比的娃娃屋, 1個, 480ml",
+      "category": "其他商品",
+      "price": 391,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://image4.coupangcdn.com/image/retail/images/2026/07/20/9/3/19ebe884-cdde-4af5-be71-d0f1c6e74dce.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-74d74282e6b06210&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D711377219764227%26itemId%3D711377219764228%26vendorItemId%3D711377215668282&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D711377219764227%26itemId%3D711377219764228%26vendorItemId%3D711377215668282%26traceid%3DV0-143-74d74282e6b06210%26pt%3D0%26slot%3D23",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 391,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:570131046367232",
+      "productUrl": "",
+      "title": "peripera 台灣公司貨 口袋四格眼影盤 6g, 07 草莓牛奶, 1個",
+      "category": "食品飲料",
+      "price": 299,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://image13.coupangcdn.com/image/retail/images/12342143555912-9c03096b-c223-4364-af10-89c296361ba8.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-64812ce12ab3d1dc&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D570131046367232%26itemId%3D570131046383616%26vendorItemId%3D570131042238464&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D570131046367232%26itemId%3D570131046383616%26vendorItemId%3D570131042238464%26traceid%3DV0-143-64812ce12ab3d1dc%26pt%3D0%26slot%3D24",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 299,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:268226097266695",
+      "productUrl": "",
+      "title": "Tefal 特福 巴洛克系列不沾鍋具組 3入, 26公分平底鍋 + 32公分炒鍋加蓋, 紅色, 1組",
+      "category": "居家廚房",
+      "price": 942,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://img5a.coupangcdn.com/image/sd_image/9089/794ee4a040c8033d2a837cb7e03682bf3bf52cb0aed1a86824d335f2eda8.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-0aab4d80384de18d&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D268226097266695%26itemId%3D268227137486856%26vendorItemId%3D268228068605954&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D268226097266695%26itemId%3D268227137486856%26vendorItemId%3D268228068605954%26traceid%3DV0-143-0aab4d80384de18d%26pt%3D0%26slot%3D25",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 942,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:708928882917449",
+      "productUrl": "",
+      "title": "YBtoo pet 悦佰兔 寵物外出雙肩包 JCB042, 灰綠色, 1個",
+      "category": "寵物用品",
+      "price": 1170,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://image14.coupangcdn.com/image/retail/images/2026/07/13/17/6/ed8325c3-ecc9-4894-bcdf-ef90bdff59d1.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-25bcd2d8693a2753&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D708928882917449%26itemId%3D708928882999369%26vendorItemId%3D708928883015742&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D708928882917449%26itemId%3D708928882999369%26vendorItemId%3D708928883015742%26traceid%3DV0-143-25bcd2d8693a2753%26pt%3D0%26slot%3D26",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 1170,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:699135279546382",
+      "productUrl": "",
+      "title": "BANDAI 萬代 Pokemon PLAMO 收藏集 025 火伊步 組裝模型, 1個",
+      "category": "其他商品",
+      "price": 179,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://img1a.coupangcdn.com/image/retail/images/2026/06/16/15/3/cc3367cd-4049-4195-9575-5bb9f097c92a.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-e6a70b57c66d65b9&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D699135279546382%26itemId%3D699135279513612%26vendorItemId%3D699135279628289&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D699135279546382%26itemId%3D699135279513612%26vendorItemId%3D699135279628289%26traceid%3DV0-143-e6a70b57c66d65b9%26pt%3D0%26slot%3D27",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 179,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:692559277850672",
+      "productUrl": "",
+      "title": "JMsolution 肌司研 維他命C亮白防曬棒UV50 + 溫和不致敏配方, 20g, 1個",
+      "category": "美妝保養",
+      "price": 299,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://img1c.coupangcdn.com/image/retail/images/2026/05/29/13/3/aad2a97b-a801-4564-b4fc-3fd89b64f144.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-5454569e354dbdb0&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D692559277850672%26itemId%3D692559277735984%26vendorItemId%3D692559277752357&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D692559277850672%26itemId%3D692559277735984%26vendorItemId%3D692559277752357%26traceid%3DV0-143-5454569e354dbdb0%26pt%3D0%26slot%3D28",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 299,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:664075075715106",
+      "productUrl": "",
+      "title": "NEOFLAM 公司貨 Rosey系列 電磁爐適用陶瓷塗層鑄造雙鍋組 2入, 蜜桃粉, 1套, 單柄湯鍋 18cm + 炒鍋 28cm",
+      "category": "居家廚房",
+      "price": 1999,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://img5c.coupangcdn.com/image/retail/images/148006445202179-a4d11137-5cb6-4b32-9dcb-b3abd5f44f3e.png",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-22dae49eee79140c&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D664075075715106%26itemId%3D664075075616801%26vendorItemId%3D663874076164188&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D664075075715106%26itemId%3D664075075616801%26vendorItemId%3D663874076164188%26traceid%3DV0-143-22dae49eee79140c%26pt%3D0%26slot%3D29",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 1999,
+          "at": "2026-12-01T02:49:52.966Z"
+        }
+      ]
+    },
+    {
+      "id": "goldbox:460204512575490",
+      "productUrl": "",
+      "title": "One-day's you 台灣公司貨 金縷梅毛孔緊緻爽膚棉, 60片, 1盒",
+      "category": "其他商品",
+      "price": 340,
+      "originalPrice": null,
+      "source": "coupang-goldbox",
+      "priceStatus": null,
+      "priceLabel": "",
+      "displayFold": null,
+      "otherOffer": null,
+      "verified": true,
+      "checkedAt": "2026-12-01T02:49:52.966Z",
+      "image": "https://image12.coupangcdn.com/image/retail/images/101233422274109-295cc482-8af3-419d-a996-f4028d3a7141.jpg",
+      "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-565a477080289d4c&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D460204512575490%26itemId%3D460204512608258%26vendorItemId%3D460204508397590&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D460204512575490%26itemId%3D460204512608258%26vendorItemId%3D460204508397590%26traceid%3DV0-143-565a477080289d4c%26pt%3D0%26slot%3D30",
+      "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
+      "history": [
+        {
+          "price": 340,
+          "at": "2026-12-01T02:49:52.966Z"
         }
       ]
     }
