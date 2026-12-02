@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T23:20:30.6701306Z",
+  "updatedAt": "2026-12-02T23:50:20.5341698Z",
   "products": [
     {
       "id": "goldbox:677360038625309",
@@ -13267,14 +13267,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://img1a.coupangcdn.com/image/vendor_inventory/image_audit/prod/75cc2247-10d8-41bd-a624-94d1e904be3c_fixing_v2.png",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://image10.coupangcdn.com/image/vendor_inventory/image_audit/prod/75cc2247-10d8-41bd-a624-94d1e904be3c_fixing_v2.png",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-0015dc54d0420485&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D21009830800851%26itemId%3D21029445280993%26vendorItemId%3D21003213968949&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D21009830800851%26itemId%3D21029445280993%26vendorItemId%3D21003213968949%26traceid%3DV0-143-0015dc54d0420485%26pt%3D0%26slot%3D1",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 1095,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 1095,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13293,14 +13297,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image10.coupangcdn.com/image/vendor_inventory/26a9/934d5acfa8f3b59b9073affbbbf9c10bec646df6db2142af07ff21b65abe.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://img1a.coupangcdn.com/image/vendor_inventory/26a9/934d5acfa8f3b59b9073affbbbf9c10bec646df6db2142af07ff21b65abe.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-302fdeabc834f9ee&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D21008084711184%26itemId%3D21022812356211%26vendorItemId%3D21089847224209&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D21008084711184%26itemId%3D21022812356211%26vendorItemId%3D21089847224209%26traceid%3DV0-143-302fdeabc834f9ee%26pt%3D0%26slot%3D2",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 443,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 443,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13319,14 +13327,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image11.coupangcdn.com/image/retail/images/2026/04/24/14/7/bee9739e-c594-4cd6-ab7b-5d368e2ad8fc.png",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://image12.coupangcdn.com/image/retail/images/2026/04/24/14/7/bee9739e-c594-4cd6-ab7b-5d368e2ad8fc.png",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-511e6fd77e33cd2c&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D679891699531845%26itemId%3D679891699630148%26vendorItemId%3D679891699531826&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D679891699531845%26itemId%3D679891699630148%26vendorItemId%3D679891699531826%26traceid%3DV0-143-511e6fd77e33cd2c%26pt%3D0%26slot%3D3",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 1097,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 1097,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13345,14 +13357,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://img2a.coupangcdn.com/image/retail/images/2026/07/24/14/8/9d570fb9-ddb5-4b5a-9aca-d54a00608b05.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://img4a.coupangcdn.com/image/retail/images/2026/07/24/14/8/9d570fb9-ddb5-4b5a-9aca-d54a00608b05.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-f6743ded6f325287&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D712873701408811%26itemId%3D712873701392428%26vendorItemId%3D712873701392406&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D712873701408811%26itemId%3D712873701392428%26vendorItemId%3D712873701392406%26traceid%3DV0-143-f6743ded6f325287%26pt%3D0%26slot%3D4",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 285,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 285,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13371,14 +13387,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image3.coupangcdn.com/image/retail/images/2026/10/14/16/5/d3521840-f2e3-427c-b795-9f04d7b80713.png",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://img1c.coupangcdn.com/image/retail/images/2026/10/14/16/5/d3521840-f2e3-427c-b795-9f04d7b80713.png",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-d6b5c63f4179ce1f&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D742631881441343%26itemId%3D742631881457731%26vendorItemId%3D742631881326644&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D742631881441343%26itemId%3D742631881457731%26vendorItemId%3D742631881326644%26traceid%3DV0-143-d6b5c63f4179ce1f%26pt%3D0%26slot%3D5",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 439,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 439,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13397,8 +13417,8 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image12.coupangcdn.com/image/retail/images/2026/04/28/16/5/608c1391-6603-44fd-aa94-57adc20eab4b.png",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://image13.coupangcdn.com/image/retail/images/2026/04/28/16/5/608c1391-6603-44fd-aa94-57adc20eab4b.png",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-9b6228469c91036c&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D680970545922071%26itemId%3D681370464321556%26vendorItemId%3D681370464419851&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D680970545922071%26itemId%3D681370464321556%26vendorItemId%3D681370464419851%26traceid%3DV0-143-9b6228469c91036c%26pt%3D0%26slot%3D6",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
@@ -13409,6 +13429,10 @@
         {
           "price": 1099,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 1099,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13427,8 +13451,8 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image11.coupangcdn.com/image/retail/images/428126591398823-df453999-4e85-4a24-81bd-b8969a3cfb9f.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://img5a.coupangcdn.com/image/retail/images/428126591398823-df453999-4e85-4a24-81bd-b8969a3cfb9f.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-eedf6fde4788c4ec&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D542566684540931%26itemId%3D542566684459009%26vendorItemId%3D542566684540930&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D542566684540931%26itemId%3D542566684459009%26vendorItemId%3D542566684540930%26traceid%3DV0-143-eedf6fde4788c4ec%26pt%3D0%26slot%3D7",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
@@ -13515,6 +13539,10 @@
         {
           "price": 4999,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 4999,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13533,14 +13561,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image4.coupangcdn.com/image/retail/images/85439129769890-16d54ccd-25ae-4a27-b240-b80c06aa0c0f.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://image13.coupangcdn.com/image/retail/images/85439129769890-16d54ccd-25ae-4a27-b240-b80c06aa0c0f.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-aa912346bdb46475&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D567508952072202%26itemId%3D567508952137729%26vendorItemId%3D567508947861505&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D567508952072202%26itemId%3D567508952137729%26vendorItemId%3D567508947861505%26traceid%3DV0-143-aa912346bdb46475%26pt%3D0%26slot%3D8",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 129,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 129,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13559,14 +13591,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image2.coupangcdn.com/image/retail/images/162446099430583-74a849bf-3985-4b75-bda4-4768ad3b34c6.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://image1.coupangcdn.com/image/retail/images/162446099430583-74a849bf-3985-4b75-bda4-4768ad3b34c6.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-886646d8bd9d8fdb&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D676619710382130%26itemId%3D676977765646420%26vendorItemId%3D676977765531715&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D676619710382130%26itemId%3D676977765646420%26vendorItemId%3D676977765531715%26traceid%3DV0-143-886646d8bd9d8fdb%26pt%3D0%26slot%3D9",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 1173,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 1173,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13585,14 +13621,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image7.coupangcdn.com/image/retail/images/3303831453342-ab19de0f-44f6-4872-8658-ae52959b6d77.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://img2a.coupangcdn.com/image/retail/images/3303831453342-ab19de0f-44f6-4872-8658-ae52959b6d77.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-8ae84df0a882e103&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D556729494306817%26itemId%3D556639270633473%26vendorItemId%3D556639266439169&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D556729494306817%26itemId%3D556639270633473%26vendorItemId%3D556639266439169%26traceid%3DV0-143-8ae84df0a882e103%26pt%3D0%26slot%3D10",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 1334,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 1334,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13611,14 +13651,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://img1a.coupangcdn.com/image/retail/images/97315196849004-8467c5cd-0b45-4de5-ad70-1bdfbcae74ec.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://img5c.coupangcdn.com/image/retail/images/97315196849004-8467c5cd-0b45-4de5-ad70-1bdfbcae74ec.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-241ba777f1ddec55&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D491479487119372%26itemId%3D491479487135751%26vendorItemId%3D491479487201283&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D491479487119372%26itemId%3D491479487135751%26vendorItemId%3D491479487201283%26traceid%3DV0-143-241ba777f1ddec55%26pt%3D0%26slot%3D11",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 408,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 408,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13637,8 +13681,8 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image12.coupangcdn.com/image/retail/images/5474413417542460-e4b15526-d120-487c-99f4-1c36fcf5d8e8.png",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://image7.coupangcdn.com/image/retail/images/5474413417542460-e4b15526-d120-487c-99f4-1c36fcf5d8e8.png",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-9e6845443da28e69&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D684544713588752%26itemId%3D684544713687057%26vendorItemId%3D684544713588740&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D684544713588752%26itemId%3D684544713687057%26vendorItemId%3D684544713588740%26traceid%3DV0-143-9e6845443da28e69%26pt%3D0%26slot%3D12",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
@@ -13709,6 +13753,10 @@
         {
           "price": 1811,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 1811,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13727,14 +13775,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image15.coupangcdn.com/image/retail/images/148006445202179-a4d11137-5cb6-4b32-9dcb-b3abd5f44f3e.png",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://image1.coupangcdn.com/image/retail/images/148006445202179-a4d11137-5cb6-4b32-9dcb-b3abd5f44f3e.png",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-22dae49eee79140c&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D664075075715106%26itemId%3D664075075616801%26vendorItemId%3D663874076164188&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D664075075715106%26itemId%3D664075075616801%26vendorItemId%3D663874076164188%26traceid%3DV0-143-22dae49eee79140c%26pt%3D0%26slot%3D13",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 1999,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 1999,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13753,14 +13805,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image12.coupangcdn.com/image/retail/images/487977828961074-e5cce161-78e6-4d07-9cb4-dba1c63592de.png",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://image4.coupangcdn.com/image/retail/images/487977828961074-e5cce161-78e6-4d07-9cb4-dba1c63592de.png",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-3edcef8fea2641db&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D686417688543255%26itemId%3D740033912668213%26vendorItemId%3D740033912684575&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D686417688543255%26itemId%3D740033912668213%26vendorItemId%3D740033912684575%26traceid%3DV0-143-3edcef8fea2641db%26pt%3D0%26slot%3D14",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 8490,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 8490,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13779,14 +13835,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image12.coupangcdn.com/image/retail/images/2026/04/21/16/4/c0d07ed5-16b2-448b-aae1-b853427be76f.png",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://image7.coupangcdn.com/image/retail/images/2026/04/21/16/4/c0d07ed5-16b2-448b-aae1-b853427be76f.png",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-80802ebd1df7ea6f&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D678839071916069%26itemId%3D678839071948838%26vendorItemId%3D678839071932435&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D678839071916069%26itemId%3D678839071948838%26vendorItemId%3D678839071932435%26traceid%3DV0-143-80802ebd1df7ea6f%26pt%3D0%26slot%3D15",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 1299,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 1299,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13805,14 +13865,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image1.coupangcdn.com/image/retail/images/73540524515396-f282fc2b-0ace-4d15-9175-98330649651c.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://image10.coupangcdn.com/image/retail/images/73540524515396-f282fc2b-0ace-4d15-9175-98330649651c.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-b67eaf623644d8ef&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D379791588933636%26itemId%3D394336541802496%26vendorItemId%3D394336541851649&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D379791588933636%26itemId%3D394336541802496%26vendorItemId%3D394336541851649%26traceid%3DV0-143-b67eaf623644d8ef%26pt%3D0%26slot%3D16",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 249,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 249,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13831,14 +13895,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image15.coupangcdn.com/image/retail/images/2026/04/27/13/6/29e26e71-e52e-4e3f-b3e2-d2c0930a3c7d.png",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://image1.coupangcdn.com/image/retail/images/2026/04/27/13/6/29e26e71-e52e-4e3f-b3e2-d2c0930a3c7d.png",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-249e5bb415ac7f57&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D680960290766886%26itemId%3D680960290734119%26vendorItemId%3D680960290848786&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D680960290766886%26itemId%3D680960290734119%26vendorItemId%3D680960290848786%26traceid%3DV0-143-249e5bb415ac7f57%26pt%3D0%26slot%3D17",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 1299,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 1299,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13857,14 +13925,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image6.coupangcdn.com/image/retail/images/2026/03/11/10/2/cc01be2c-32e8-42be-ad7a-22e863d44ff8.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://img1c.coupangcdn.com/image/retail/images/2026/03/11/10/2/cc01be2c-32e8-42be-ad7a-22e863d44ff8.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-a9cbbe775a6fd040&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D663892627685421%26itemId%3D663892627570732%26vendorItemId%3D663892627685397&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D663892627685421%26itemId%3D663892627570732%26vendorItemId%3D663892627685397%26traceid%3DV0-143-a9cbbe775a6fd040%26pt%3D0%26slot%3D18",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 554,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 554,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13883,14 +13955,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image7.coupangcdn.com/image/retail/images/2026/09/03/9/4/cbad9ef4-2b2e-4a46-a78e-abc32845aa84.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://img4a.coupangcdn.com/image/retail/images/2026/09/03/9/4/cbad9ef4-2b2e-4a46-a78e-abc32845aa84.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-98cfa6eaffa07558&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D727654005096455%26itemId%3D727654005063689%26vendorItemId%3D727654000902223&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D727654005096455%26itemId%3D727654005063689%26vendorItemId%3D727654000902223%26traceid%3DV0-143-98cfa6eaffa07558%26pt%3D0%26slot%3D19",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 1450,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 1450,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13909,14 +13985,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://img5a.coupangcdn.com/image/retail/images/2026/08/18/16/5/b3730f70-6654-4183-9bb9-34706be355f7.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://image11.coupangcdn.com/image/retail/images/2026/08/18/16/5/b3730f70-6654-4183-9bb9-34706be355f7.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-da2a0a37384e86a1&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D721956043096131%26itemId%3D721956042997827%26vendorItemId%3D721956042981431&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D721956043096131%26itemId%3D721956042997827%26vendorItemId%3D721956042981431%26traceid%3DV0-143-da2a0a37384e86a1%26pt%3D0%26slot%3D20",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 412,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 412,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13935,14 +14015,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://img5a.coupangcdn.com/image/retail/images/2025/06/19/16/9/6cd37e2b-dd4f-4c52-a737-a10b2e70b0a9.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://img5c.coupangcdn.com/image/retail/images/2025/06/19/16/9/6cd37e2b-dd4f-4c52-a737-a10b2e70b0a9.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-d88d9db25f578103&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D567953514741760%26itemId%3D567953514725376%26vendorItemId%3D567953514790912&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D567953514741760%26itemId%3D567953514725376%26vendorItemId%3D567953514790912%26traceid%3DV0-143-d88d9db25f578103%26pt%3D0%26slot%3D21",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 553,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 553,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13961,14 +14045,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image15.coupangcdn.com/image/retail/images/139524532930651-df87e802-eb80-4ffb-acb1-49b4cec25e5d.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://image1.coupangcdn.com/image/retail/images/139524532930651-df87e802-eb80-4ffb-acb1-49b4cec25e5d.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-4db8bfbc1b4be4fe&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D192869184782340%26itemId%3D192870371786756%26vendorItemId%3D192869805572097&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D192869184782340%26itemId%3D192870371786756%26vendorItemId%3D192869805572097%26traceid%3DV0-143-4db8bfbc1b4be4fe%26pt%3D0%26slot%3D22",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 140,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 140,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -13987,8 +14075,8 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image7.coupangcdn.com/image/retail/images/2026/07/24/13/9/cd6cfde4-311a-41a4-966e-61956547b471.png",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://img1c.coupangcdn.com/image/retail/images/2026/07/24/13/9/cd6cfde4-311a-41a4-966e-61956547b471.png",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-437c50ef0e8a48c2&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D712849294770250%26itemId%3D712849294770252%26vendorItemId%3D712849290444864&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D712849294770250%26itemId%3D712849294770252%26vendorItemId%3D712849290444864%26traceid%3DV0-143-437c50ef0e8a48c2%26pt%3D0%26slot%3D23",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
@@ -14031,6 +14119,10 @@
         {
           "price": 550,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 550,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -14049,8 +14141,8 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image1.coupangcdn.com/image/retail/images/2026/08/21/11/3/97fb4dd3-d112-40f2-b809-9d8268ec22b4.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://img4c.coupangcdn.com/image/retail/images/2026/08/21/11/3/97fb4dd3-d112-40f2-b809-9d8268ec22b4.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-c98cc116a4e09c6e&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D722978664726528%26itemId%3D722978664759301%26vendorItemId%3D722978660565046&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D722978664726528%26itemId%3D722978664759301%26vendorItemId%3D722978660565046%26traceid%3DV0-143-c98cc116a4e09c6e%26pt%3D0%26slot%3D24",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
@@ -14157,6 +14249,10 @@
         {
           "price": 799,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 799,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -14175,8 +14271,8 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image9.coupangcdn.com/image/sd_image/9089/794ee4a040c8033d2a837cb7e03682bf3bf52cb0aed1a86824d335f2eda8.png",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://img4a.coupangcdn.com/image/sd_image/9089/794ee4a040c8033d2a837cb7e03682bf3bf52cb0aed1a86824d335f2eda8.png",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-0aab4d80384de18d&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D268226097266695%26itemId%3D268227137486856%26vendorItemId%3D268228068605954&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D268226097266695%26itemId%3D268227137486856%26vendorItemId%3D268228068605954%26traceid%3DV0-143-0aab4d80384de18d%26pt%3D0%26slot%3D25",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
@@ -14215,6 +14311,10 @@
         {
           "price": 1017,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 1017,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -14233,8 +14333,8 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image4.coupangcdn.com/image/retail/images/31814190565728-d0bbc20d-1b5a-43a2-9730-65d23c8e6679.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://image2.coupangcdn.com/image/retail/images/31814190565728-d0bbc20d-1b5a-43a2-9730-65d23c8e6679.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-941591350c7c977e&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D592843412324352%26itemId%3D593270753181700%26vendorItemId%3D593270748905473&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D592843412324352%26itemId%3D593270753181700%26vendorItemId%3D593270748905473%26traceid%3DV0-143-941591350c7c977e%26pt%3D0%26slot%3D26",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
@@ -14245,6 +14345,10 @@
         {
           "price": 495,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 495,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -14263,14 +14367,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://img3c.coupangcdn.com/image/retail/images/2026/06/04/11/4/1a4e3926-da0a-4ad0-9c74-4e6b298cc3d5.png",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://static.coupangcdn.com/image/retail/images/2026/06/04/11/4/1a4e3926-da0a-4ad0-9c74-4e6b298cc3d5.png",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-9600b468185030bb&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D694730232823869%26itemId%3D694730232807486%26vendorItemId%3D694730232709164&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D694730232823869%26itemId%3D694730232807486%26vendorItemId%3D694730232709164%26traceid%3DV0-143-9600b468185030bb%26pt%3D0%26slot%3D27",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 999,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 999,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -14289,14 +14397,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://img2c.coupangcdn.com/image/retail/images/266852094168257-78d19572-3964-4f0e-8db4-78db00767ea1.png",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://img5a.coupangcdn.com/image/retail/images/266852094168257-78d19572-3964-4f0e-8db4-78db00767ea1.png",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-887539b7f1279a71&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D494355647283209%26itemId%3D494355643006979%26vendorItemId%3D494355643006978&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D494355647283209%26itemId%3D494355643006979%26vendorItemId%3D494355643006978%26traceid%3DV0-143-887539b7f1279a71%26pt%3D0%26slot%3D28",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 62,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 62,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -14315,8 +14427,8 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image7.coupangcdn.com/image/retail/images/2026/09/24/10/8/bed22b95-9aaf-4210-aca3-6f80946af872.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://image2.coupangcdn.com/image/retail/images/2026/09/24/10/8/bed22b95-9aaf-4210-aca3-6f80946af872.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-4ade31a16fcdfe89&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D686405122310213%26itemId%3D735274585669642%26vendorItemId%3D735274585604097&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D686405122310213%26itemId%3D735274585669642%26vendorItemId%3D735274585604097%26traceid%3DV0-143-4ade31a16fcdfe89%26pt%3D0%26slot%3D29",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
@@ -14419,6 +14531,10 @@
         {
           "price": 1065,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 1065,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     },
@@ -14437,14 +14553,18 @@
       "displayFold": null,
       "otherOffer": null,
       "verified": true,
-      "checkedAt": "2026-12-02T23:20:30.670Z",
-      "image": "https://image15.coupangcdn.com/image/retail/images/2026/03/06/13/7/7bee444c-9f9b-474f-8864-c3fe7ccc9f19.jpg",
+      "checkedAt": "2026-12-02T23:50:20.534Z",
+      "image": "https://image5.coupangcdn.com/image/retail/images/2026/03/06/13/7/7bee444c-9f9b-474f-8864-c3fe7ccc9f19.jpg",
       "affiliateUrl": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF4367548&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF4367548&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-143-8f5c40790e04ec65&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D662120341323910%26itemId%3D662120341307527%26vendorItemId%3D662120341323888&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF4367548%26pageKey%3D662120341323910%26itemId%3D662120341307527%26vendorItemId%3D662120341323888%26traceid%3DV0-143-8f5c40790e04ec65%26pt%3D0%26slot%3D30",
       "condition": "酷澎官方每日特價資料；API 未提供原價，無法計算折數。價格以酷澎結帳頁為準。",
       "history": [
         {
           "price": 1199,
           "at": "2026-12-02T23:20:30.670Z"
+        },
+        {
+          "price": 1199,
+          "at": "2026-12-02T23:50:20.534Z"
         }
       ]
     }
